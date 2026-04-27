@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+budun.db
+budun_yedek_*.db
+budun_test.db
+build/
+dist/
+*.spec
+.env

@@ -1,0 +1,249 @@
+/* BUDUN Sigorta - Modern Açık Mavi ve Beyaz Tema (Light Blue & White) */
+
+/* Ana Pencere ve Temel Arka Plan */
+QMainWindow, QWidget {
+    background-color: #0f172a; /* Çok uçuk mavi/gri arka plan */
+    color: #f8fafc; /* Okunabilir koyu gri/mavi metin */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ScrollArea (Kaydırma çubuğu alanları) */
+QScrollArea, QScrollArea > QWidget > QWidget {
+    background-color: transparent;
+    border: none;
+}
+
+/* GroupBox (Müşteri Bilgileri, Poliçe Bilgileri vb. paneller) */
+QGroupBox {
+    font-weight: bold;
+    font-size: 11pt;
+    color: #bae6fd; /* Koyu mavi başlık metni */
+    border: 1px solid #f8fafc; /* İnce zarif kenarlık */
+    border-radius: 8px;
+    margin-top: 30px; /* Başlığın sığması için 30px boşluk */
+    padding-top: 15px;
+    padding-bottom: 10px;
+    background-color: #0f172a; /* Bembeyaz iç panel */
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 15px;
+    padding: 6px 12px;
+    background-color: #1e3a8a; /* Açık mavi başlık arka planı */
+    border: 1px solid #7dd3fc;
+    border-radius: 6px;
+    color: #7dd3fc; /* Başlık metin rengi */
+}
+
+/* Form Alanları (QLineEdit, QComboBox, QDateEdit, vb.) */
+QLineEdit, QComboBox, QDateEdit, QTextEdit {
+    padding: 6px 10px; /* Yazıların kutuya tam sığması için optimize edildi */
+    min-height: 24px;
+    border: 1px solid #f8fafc;
+    border-radius: 6px;
+    background-color: #0f172a;
+    font-size: 11pt;
+    color: #0f172a;
+    selection-background-color: #7dd3fc;
+    selection-color: #7dd3fc;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QTextEdit:focus {
+    border: 2px solid #3b82f6; /* Odaklanınca belirgin mavi */
+    background-color: #0f172a;
+}
+QLineEdit:hover, QComboBox:hover, QDateEdit:hover, QTextEdit:hover {
+    border: 1px solid #94a3b8;
+}
+
+/* ComboBox ve DateEdit Açılır Menü Okları */
+QComboBox::drop-down, QDateEdit::drop-down {
+    border: none;
+    background-color: transparent;
+    width: 30px;
+}
+QComboBox::down-arrow, QDateEdit::down-arrow {
+    image: none;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #94a3b8;
+    width: 0;
+    height: 0;
+    margin-right: 10px;
+}
+QComboBox::down-arrow:hover, QDateEdit::down-arrow:hover {
+    border-top-color: #3b82f6;
+}
+QComboBox QAbstractItemView {
+    border: 1px solid #f8fafc;
+    selection-background-color: #1e3a8a;
+    selection-color: #7dd3fc;
+    background-color: #0f172a;
+}
+
+/* Butonlar */
+QPushButton {
+    padding: 10px 20px;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #3b82f6, stop:1 #2563eb); /* Canlı mavi gradient */
+    color: white;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    font-size: 11pt;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #60a5fa, stop:1 #3b82f6);
+    border: 1px solid #3b82f6;
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1d4ed8, stop:1 #1e40af);
+}
+QPushButton:disabled {
+    background: #f8fafc;
+    color: #94a3b8;
+    border: 1px solid #f8fafc;
+}
+
+/* Sekmeler (TabWidget) */
+QTabWidget::pane {
+    border: 1px solid #f8fafc;
+    border-radius: 8px;
+    background-color: #0f172a;
+    top: -1px;
+}
+QTabBar::tab {
+    background: #0f172a;
+    color: #94a3b8;
+    padding: 12px 24px;
+    border: 1px solid #f8fafc;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    margin-right: 4px;
+    font-weight: bold;
+}
+QTabBar::tab:hover {
+    background: #1e3a8a;
+    color: #7dd3fc;
+}
+QTabBar::tab:selected {
+    background: #0f172a;
+    color: #2563eb; /* Seçili sekme canlı mavi */
+    border: 1px solid #f8fafc;
+    border-bottom: 2px solid #0f172a; /* Alttaki çizgiyi gizle */
+}
+
+/* Tablolar (Poliçeler, Raporlar vb.) */
+QTableWidget {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #f8fafc;
+    border-radius: 8px;
+    gridline-color: #f8fafc; /* Açık gri çizgiler */
+    selection-background-color: #1e3a8a; /* Seçili satır açık mavi */
+    selection-color: #7dd3fc;
+}
+QTableWidget::item {
+    padding: 6px;
+    border-bottom: 1px solid #0f172a;
+    background-color: transparent;
+}
+QTableWidget::item:hover {
+    background-color: #0f172a;
+}
+QHeaderView::section {
+    background-color: #0f172a; /* Başlıklar hafif gri */
+    color: #cbd5e1;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #f8fafc;
+    border-right: 1px solid #f8fafc;
+    font-weight: bold;
+    font-size: 10pt;
+}
+
+/* Ayırıcı (Splitter) */
+QSplitter::handle {
+    background-color: #f8fafc;
+    width: 4px;
+    border-radius: 2px;
+}
+QSplitter::handle:hover {
+    background-color: #93c5fd;
+}
+
+/* QLabel Özelleştirmeleri */
+QLabel {
+    background-color: transparent;
+    font-weight: 500;
+}
+
+/* BUDUN Ana Logo */
+#appLogo {
+    color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0ea5e9, stop:1 #0284c7); /* Yatay gradient mavi */
+    background: transparent;
+    letter-spacing: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-weight: 900;
+}
+
+/* Sol Üst Ayarlar Butonu (BUDUN Logosu Görünümlü) */
+#budunSettingsBtn {
+    background: transparent;
+    color: #7dd3fc;
+    border: none;
+    font-family: 'Segoe UI Black', sans-serif;
+    font-size: 22pt;
+    font-weight: 900;
+    letter-spacing: 5px;
+    padding: 0px 10px;
+    text-align: left;
+}
+#budunSettingsBtn:hover {
+    color: #3b82f6; /* Üzerine gelince açık mavi */
+    background: rgba(224, 242, 254, 0.5);
+    border-radius: 8px;
+}
+#budunSettingsBtn:pressed {
+    color: #bae6fd;
+}
+
+/* KULLANICI YÖNETİMİ BUTONLARI */
+#addBtn {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #22c55e, stop:1 #16a34a); /* Yeşil */
+    border: 1px solid #15803d;
+}
+#addBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #4ade80, stop:1 #22c55e);
+}
+#refreshBtn {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #94a3b8); /* Gri */
+    color: #0f172a;
+    border: 1px solid #94a3b8;
+}
+#refreshBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #f8fafc);
+}
+
+/* Tablo İçi İşlem Butonları */
+#actionEditBtn {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #38bdf8, stop:1 #0284c7); /* Açık Mavi */
+    border: 1px solid #7dd3fc;
+    font-size: 10pt;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+#actionEditBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #7dd3fc, stop:1 #38bdf8);
+}
+#actionDeleteBtn {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f87171, stop:1 #dc2626); /* Kırmızı */
+    border: 1px solid #b91c1c;
+    font-size: 10pt;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+#actionDeleteBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fca5a5, stop:1 #f87171);
+}
